@@ -1,0 +1,11 @@
+{
+  "name": "Laporan Kunjungan SDO",
+  "short_name": "Kunjungan SDO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#08783e",
+  "description": "Aplikasi offline laporan kunjungan supplier bokar",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
